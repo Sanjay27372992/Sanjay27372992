@@ -4,9 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Sanjay+S+%F0%9F%91%8B;Python+%7C+Django+%7C+React+Developer;Full-Stack+Engineer+%7C+API+Craftsman;Turning+Ideas+Into+Production+Apps+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=sanjayselvam1985&label=Profile%20Views&color=70a5fd&style=flat-square)](https://github.com/sanjayselvam1985)
+[![Profile Views](https://komarev.com/ghpvc/?username=Sanjay27372992&label=Profile%20Views&color=70a5fd&style=flat-square)](https://github.com/Sanjay27372992)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanjay-s)
-[![Email](https://img.shields.io/badge/Email-sanjayselvam1985%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sanjayselvam1985@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Sanjay27372992%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Sanjay27372992@gmail.com)
 
 </div>
 
@@ -91,11 +91,11 @@ print(me.motto())
 
 <div align="center">
 
-<a href="https://github.com/sanjayselvam1985">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sanjayselvam1985&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+<a href="https://github.com/Sanjay27372992">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sanjay27372992&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 </a>
-<a href="https://github.com/sanjayselvam1985">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayselvam1985&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+<a href="https://github.com/Sanjay27372992">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjay27372992&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
 </div>
@@ -106,7 +106,7 @@ print(me.motto())
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=sanjayselvam1985&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Sanjay27372992&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
 
 </div>
 
@@ -116,7 +116,7 @@ print(me.motto())
 
 <div align="center">
 
-[![Sanjay's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sanjayselvam1985&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/sanjayselvam1985)
+[![Sanjay's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sanjay27372992&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/Sanjay27372992)
 
 </div>
 
@@ -126,7 +126,7 @@ print(me.motto())
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=sanjayselvam1985&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/sanjayselvam1985)
+[![trophy](https://github-profile-trophy.vercel.app/?username=Sanjay27372992&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/Sanjay27372992)
 
 </div>
 
@@ -225,8 +225,8 @@ print(me.motto())
 *"Build it. Ship it. Improve it. 🚀"*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanjay-s)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjayselvam1985@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanjayselvam1985)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sanjay27372992@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sanjay27372992)
 
 </div>
 
